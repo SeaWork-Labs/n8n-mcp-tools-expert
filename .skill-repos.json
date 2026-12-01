@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "本专家指南帮助开发者在 n8n 工作流中选择和配置 Model Context Protocol (MCP) 工具及节点格式。它提供集成 MCP 工具的结构化指导，帮助团队构建稳健的自动化流水线并更高效地连接外部服务。"
+}
